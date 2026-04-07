@@ -1,0 +1,551 @@
+
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+}
+
+.logo_div {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.nav_links ul {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    list-style-type: none;
+}
+
+
+.nav_links ul li a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.nav_links ul li a:hover {
+    display: flex;
+    color: rgb(13, 185, 134);
+    transition: all 0.3s ease-in-out;
+}
+
+.Button_div button {
+    border: none;
+    background-color: rgb(25, 190, 61);
+    color: black;
+    padding: 11px;
+    border-radius: 5px;
+
+}
+
+.Button_div button:hover {
+    color: black;
+    transform: translateY(-3.5px);
+    cursor: pointer;
+}
+
+select {
+    padding: 10px;
+    border-radius: 5px;
+
+}
+
+.video_div video {
+    height: 70vh;
+    object-fit: cover;
+    border-radius: 20px;
+
+}
+
+.video_div {
+    padding: 50px;
+
+}
+
+/* container stert */
+.cantainer2 {
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    padding: 20px;
+
+}
+
+
+.heading {
+    width: 100%;
+    border-radius: 20px;
+    margin: 0px 10px;
+    cursor: pointer;
+    position: relative;
+    padding: 20px;
+}
+
+
+
+.heading ul {
+    padding: 0;
+    font-size: x-large;
+    font-weight: bold;
+    list-style-type: none;
+
+}
+
+.heading h2 {
+    position: relative;
+    bottom: 50px;
+    font-size: 60px;
+    font-weight: bold;
+
+}
+
+.heading h3 {
+    position: relative;
+    bottom: 115px;
+    font-size: 50px;
+    font-weight: bold;
+
+}
+
+
+
+#div_1 {
+    background-color: rgba(24, 24, 202, 0.911);
+    color: white;
+
+}
+
+#div_2 {
+    background-color: rgba(81, 219, 201, 0.911);
+    color: rgba(3, 31, 3, 0.747);
+
+}
+
+#div_3 {
+    background-color: rgb(158, 72, 238);
+    color: white;
+
+}
+
+#div_4 {
+    background-color: rgb(13, 7, 59);
+    color: white;
+
+}
+
+.li_link {
+    position: relative;
+    bottom: 150px;
+}
+
+
+.arrow_icon {
+    position: absolute;
+    bottom: 10px;
+    right: 20px;
+}
+
+.ul_links li img {
+    filter: brightness(0) invert(50);
+}
+
+.ul_links li span {
+    margin-left: 10px;
+    position: relative;
+
+}
+
+.ul_links {
+    position: relative;
+    bottom: 150px;
+}
+
+/* container end */
+/* container 2 start*/
+
+
+.container3 {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    margin: 50px 40px;
+    background-color: rgb(87, 161, 87);
+    border-radius: 30px;
+    cursor: pointer;
+
+}
+
+.text_div {
+    position: relative;
+    padding: 50px;
+    color: white;
+    font-size: 20px;
+}
+
+.text_div h2 {
+    font-size: 50px;
+}
+
+/* container 2 end  */
+/* container 3 start */
+.main_div {
+    display: flex;
+    justify-content: space-between;
+    padding: 150px;
+}
+
+.div_2 h3 {
+    color: rgba(31, 30, 30, 0.89);
+    font-size: 50px;
+
+}
+
+.div_2 button {
+    border: none;
+    background-color: rgb(25, 190, 61);
+    color: black;
+    padding: 11px;
+    border-radius: 8px;
+
+}
+
+.div_2 button:hover {
+    color: black;
+    transform: translateY(-3.5px);
+    cursor: pointer;
+}
+
+
+.div_2 p {
+    width: 400px;
+    color: rgba(41, 40, 40, 0.856);
+}
+
+/* container 3 end  */
+/* container 4 start */
+.main_div_2 {
+    display: flex;
+    justify-content: space-between;
+    padding: 150px;
+    background-color: rgb(53, 231, 193);
+
+}
+
+.div_3 h3 {
+    font-size: 50px;
+}
+
+.div_3 button {
+    border: none;
+    color: black;
+    padding: 11px;
+    border-radius: 8px;
+
+}
+
+.div_3 button:hover {
+    color: black;
+    transform: translateY(-3.5px);
+    cursor: pointer;
+}
+
+
+.div_3 p {
+    width: 400px;
+
+}
+
+/* container 4 end */
+
+/* container 5 start */
+.main_div_3 {
+    display: flex;
+    justify-content: space-between;
+    padding: 150px;
+}
+
+.div_4 h3 {
+    color: rgba(14, 12, 12, 0.856);
+
+    font-size: 50px;
+
+}
+
+.div_4 button {
+    border: none;
+    background-color: rgb(25, 190, 61);
+    color: black;
+    padding: 11px;
+    border-radius: 8px;
+
+}
+
+.div_4 button:hover {
+    color: black;
+    transform: translateY(-3.5px);
+    cursor: pointer;
+}
+
+
+.div_4 p {
+    width: 400px;
+    color: rgba(14, 13, 13, 0.856);
+}
+
+/* container 5 end  */
+/* container 6  start */
+.main_div_4 {
+    display: flex;
+    justify-content: space-between;
+    padding: 150px;
+
+
+}
+
+.div_5 h3 {
+    font-size: 50px;
+    color: rgba(14, 13, 13, 0.856);
+}
+
+.div_5 button {
+    border: none;
+    color: black;
+    padding: 11px;
+    border-radius: 8px;
+    background-color: rgb(25, 190, 61);
+
+}
+
+.div_5 button:hover {
+    color: black;
+    transform: translateY(-3.5px);
+    cursor: pointer;
+}
+
+
+.div_5 p {
+    width: 400px;
+    color: rgba(14, 13, 13, 0.856);
+    
+
+
+}
+
+/* container 6 end */
+/* container 7start*/
+
+.man_section{
+    display: flex;
+    justify-content: space-between;
+    padding: 150px;
+    background-color: rgba(9, 245, 233, 0.829);
+    
+}
+.man_section img{
+    height: 300px;
+    border-radius: 20px;
+    
+
+}
+.div_6 h3{
+    position: relative;
+    font-size: 50px;
+    bottom: 150px;
+    
+}
+.div_6 img{
+     position: relative;
+      bottom: 150px;
+
+}
+.div_6 h4{
+    font-size: 30px;
+
+}
+.div_6 button:hover{
+    color: black;
+    transform: translateY(-3.5px);
+    cursor: pointer;
+
+}
+.div_6 button{
+    padding: 9px;
+    border-radius: 8px;
+}
+
+    
+
+    
+
+
+    
+.div_7 h4{
+    font-size: 30px;
+
+}
+.div_7 button:hover{
+    color: black;
+    transform: translateY(-3.5px);
+    cursor: pointer;
+
+}
+.div_7 button{
+    padding: 9px;
+    border-radius: 8px;
+}
+
+
+.div_8 h4{
+    font-size: 30px;
+
+}
+.div_8 button:hover{
+    color: black;
+    transform: translateY(-3.5px);
+    cursor: pointer;
+
+}
+.div_8 button{
+    border-radius: 8px;
+    padding: 9px;}  
+.View_1{
+    border: none;
+    background-color:rgba(9, 245, 233, 0.829) ;
+    }
+
+   
+
+/* container 7 end */
+/* container 8 start  */
+
+.container8 {
+
+    background-color: rgb(50, 206, 146);
+    justify-content: space-between;
+    padding: 10px 150px;
+
+    align-items: center;
+}
+
+.man-blog {
+    display: flex;
+    justify-content: space-between;
+}
+
+.imag-blog {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+
+.blog_img_div {
+    width: 100%;
+}
+
+.blog_div1 {
+    width: 30%;
+}
+
+.text_div6 {
+    font-size: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+.blog_buttons button {
+    padding: 8px;
+    margin-right: 15px;
+    border: none;
+    border-radius: 10px;
+    
+    color: rgb(0, 0, 0);
+}
+
+.blog_buttons button:hover {
+    cursor: pointer;
+    transform: translateY(-4.5px);
+}
+
+
+
+.blog-div1 h2 p {
+    color: black;
+    max-width: 500px;
+}
+
+
+.blog-div2 h2 p {
+    color: black;
+    max-width: 500px;
+}
+
+.blog-div3 h2 p {
+    color: black;
+    max-width: 500px;
+}
+
+/* container 7 end */
+
+
+/* container 9 start  */
+
+.container9 {
+    display: flex;
+    justify-content: space-between;
+    height: 200px;
+    padding: 20px;
+    margin: 30px 30px;
+
+}
+.container9 h3{
+    color: rgb(9, 97, 63); ;
+}
+
+.container9 ul {
+    padding: 0;
+}
+
+.footer_div1 ul li:hover {
+    color: rgb(13, 185, 134);
+    transform: translateY(-3.5px);
+    transition: all 0.3s ease-in-out;
+}
+
+.footer_div1 ul li {
+    list-style: none;
+    padding: 5px;
+}
+
+.footer_div1 h3 {
+    padding: 0;
+    margin: 0;
+}
+
+.logo_div2 {
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+#khan {
+    display: flex;
+   flex-direction: column;
+  
+    
+}
+.container10{
+    display: flex;
+    justify-content: space-between;
+    color: rgba(99, 96, 96, 0.883);
+}
+/* container 9  end  */
